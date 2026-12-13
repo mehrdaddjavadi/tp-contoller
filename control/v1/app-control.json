@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "configRevision": 1,
+  "appId": "trade-pause",
+  "packageName": "ir.mehrdadjavadi.tradepause",
+  "appEnabled": true,
+  "maintenanceMode": false,
+  "minimumSupportedVersionCode": 1,
+  "blockedVersionCodes": [],
+  "latestVersionCode": 1,
+  "latestVersionName": "1.0",
+  "forceUpdate": false,
+  "updateUrl": "",
+  "releaseNotes": "",
+  "updatedAt": "2026-12-13",
+  "messages": {
+    "fa": {
+      "appDisabled": "دسترسی به برنامه Trade Pause موقتاً غیرفعال شده است.",
+      "maintenance": "برنامه در حال به‌روزرسانی و تعمیر است. لطفاً بعداً مراجعه کنید.",
+      "blockedVersion": "این نسخه از برنامه دیگر پشتیبانی نمی‌شود.",
+      "forceUpdate": "برای ادامه استفاده باید نسخه جدید برنامه را نصب کنید.",
+      "updateAvailable": "نسخه جدیدی از برنامه منتشر شده است."
+    },
+    "en": {
+      "appDisabled": "Trade Pause is temporarily disabled.",
+      "maintenance": "Trade Pause is currently under maintenance.",
+      "blockedVersion": "This version is no longer supported.",
+      "forceUpdate": "You must install the latest version to continue.",
+      "updateAvailable": "A new version is available."
+    }
+  }
+}
